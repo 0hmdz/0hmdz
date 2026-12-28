@@ -13,7 +13,7 @@ I poke at web apps, desktop apps and CI/CD pipelines until one of them does some
 ## Bugs I've met
 
 - **Keeper Security:** found RCE.
-- **GitHub:** found RCE, and they still let me host this page.
+- **GitHub:** multiple bugs.
 - **Notion, Elastic, MongoDB, Mattermost:** found bugs in all four.
 
 ## CVEs
