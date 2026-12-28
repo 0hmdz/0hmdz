@@ -14,7 +14,7 @@ Then I write it up, wait for triage, and refresh the page a normal number of tim
 
 ## Bugs I've met
 
-- **Keeper Security:** found RCE. I was as surprised as you are.
+- **Keeper Security:** found RCE.
 - **GitHub:** found RCE, and they still let me host this page.
 - **Notion, Elastic, MongoDB, Mattermost:** found bugs in all four.
 
