@@ -6,11 +6,9 @@
 
 ### Hey, I'm Ahmed
 
-My job is to tell developers their baby is ugly.
+I'm a security researcher, on HackerOne & Bugcrowd since 2024. My job is to tell developers their baby is ugly.
 
-I'm a security researcher, on HackerOne & Bugcrowd since 2024. I poke at web apps, desktop apps and CI/CD pipelines until one of them does something it shouldn't.
-
-Then I write it up, wait for triage, and refresh the page a normal number of times.
+I poke at web apps, desktop apps and CI/CD pipelines until one of them does something it shouldn't. Then I write it up, wait for triage, and refresh the page a normal number of times.
 
 ## Bugs I've met
 
