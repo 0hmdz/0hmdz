@@ -18,6 +18,10 @@ I poke at web apps, desktop apps and CI/CD pipelines until one of them does some
 
 ## CVEs
 
+<img align="right" src="assets/octocat.gif" width="27%" alt="ASCII Octocat, blinking">
+
+<br>
+
 **[CVE-2026-15783](https://www.cve.org/CVERecord?id=CVE-2026-15783)** · GitHub Enterprise Server
 
 Private repos were telling strangers their names, branches and commit messages.
@@ -28,6 +32,8 @@ Private repos were telling strangers their names, branches and commit messages.
 
 What broke, in one line.
 -->
+
+<br clear="both">
 
 ## Connect
 
