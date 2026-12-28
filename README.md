@@ -4,8 +4,6 @@
 
 ## About me
 
-<img align="right" src="assets/bug.gif" width="28%" alt="Dithered stag beetle seen from above">
-
 ### Hey, I'm Ahmed
 
 My job is to tell developers their baby is ugly.
@@ -13,8 +11,6 @@ My job is to tell developers their baby is ugly.
 I'm a security researcher, on HackerOne & Bugcrowd since 2024. I poke at web apps, desktop apps and CI/CD pipelines until one of them does something it shouldn't.
 
 Then I write it up, wait for triage, and refresh the page a normal number of times.
-
-<br clear="both">
 
 ## Bugs I've met
 
